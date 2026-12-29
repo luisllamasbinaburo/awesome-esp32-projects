@@ -1,0 +1,458 @@
+{
+  "Arduino-TideLife": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-AgentGarden": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-AgentInbox": [
+    "docs/images/demo.gif",
+    ""
+  ],
+  "ESP32-AIQuotaMonitor": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-AIWalkieTalkie": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-ApproveButton": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Aquarium": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-ArcReactor": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Asteroids": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Atom": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Aurora": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-BabyCryDetector": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-BalancingBall": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-BallPit": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-BellBounce": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-BlackHole": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-BlockDrop": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Bonsai": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-BrickBreaker": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-BubbleShooter": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Camera-Webserver": [
+    "",
+    ""
+  ],
+  "ESP32-Christmas": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Clothes": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-CPU": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-DeathStar": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-DeusExMachina": [
+    "docs/images/demo.gif",
+    "Core2"
+  ],
+  "ESP32-DNA": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-DotMonitor": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-DrStrangePortal": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-EnterpriseD": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Examples": [
+    "",
+    ""
+  ],
+  "ESP32-FaceExpressions": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Fire": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-FlappyBirds": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-FlipClock": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-FluidInk": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Fluids": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-FluxCapacitor": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-FridgeWatch": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Galaxy": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Globe": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Halloween": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-HammockRocker": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-InvertedPendulum": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Jellyfish": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Kaleidoscope": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-LavaLamp": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-LearnColors": [
+    "docs/images/demo.gif",
+    "Core2"
+  ],
+  "ESP32-LightCycles": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Lightning": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-LightningStorm": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-LightSaber": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Liquids": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Mandelbrot": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Maze": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-MazeChase": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-MCPServer": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Mercury": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-MissileDefense": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Monday": [
+    "docs/images/demo.gif",
+    "Core2"
+  ],
+  "ESP32-NewtonsCradle": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-NewYear2027": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Nixie": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-OfflineWakeWord": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-OneRing": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Oscilloscope": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Panda": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-ParticleFaces": [
+    "docs/images/demo.gif",
+    ""
+  ],
+  "ESP32-Particles": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Penguin": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Petuino": [
+    "",
+    ""
+  ],
+  "ESP32-PhotonCube": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-PIDHeater": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Pinball": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-PipBoy": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-PixelCity": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Planetarium": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-PlasmaBall": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-PocketTranslator": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Pong": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Portal": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-PromptMacropad": [
+    "docs/images/demo.gif",
+    "Core2, M5StickC Plus"
+  ],
+  "ESP32-Pseudo3DRacer": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Raycaster": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-RemoteCanvas": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Render3D": [
+    "docs/images/demo.gif",
+    "CoreS3"
+  ],
+  "ESP32-RetroAmp": [
+    "docs/images/demo.gif",
+    "Core2"
+  ],
+  "ESP32-RobotArm": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Sand": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Sauron": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-SleepyCat": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Slime": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-SmokeChamber": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Snake": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-SnowGlobe": [
+    "docs/images/demo.gif",
+    "Core2"
+  ],
+  "ESP32-SoapBubble": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-SolarFlare": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Sonar": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-SoundClassifier": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-SpaceInvasion": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-SpectrumAnalyzer": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-SporeDuel": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Stargate": [
+    "docs/images/demo.gif",
+    "ESP32-S3"
+  ],
+  "ESP32-Steampunk": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-TicTacToe": [
+    "docs/images/demo.gif",
+    "Core2"
+  ],
+  "ESP32-Tornado": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-Twitch-Pixel": [
+    "",
+    ""
+  ],
+  "ESP32-Valentine": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ],
+  "ESP32-VerletRope": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-VideoStreaming": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-WarpCore": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-WaterTank": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-Wireframe": [
+    "docs/images/demo.gif",
+    "M5StickC Plus"
+  ],
+  "ESP32-ZenGarden": [
+    "docs/images/demo.gif",
+    "M5StickC Plus, Core2"
+  ]
+}
