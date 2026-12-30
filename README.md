@@ -1,188 +1,277 @@
-[Luis Llamas](https://github.com/luisllamasbinaburo)  /  [luisllamas.es](https://www.luisllamas.es/)
+<img src="assets/header.webp" width="100%" alt="Awesome ESP32 projects, by Luis Llamas">
 
-# ESP32 projects
+**119 projects for the ESP32**, most of them for the M5StickC Plus and other M5Stack devices. Games, simulations, film props, clocks, robots and AI gadgets, all with their source code. Click on any of them to open its repository.
 
-Pick a scene, game or device to build. Each project links to its source and setup instructions. Look for desktop simulators if you want to experiment before flashing a board.
+The pictures come from the desktop simulators and previews of each project.
+
+[Space and science](#space-and-science) · [Physics and fluids](#physics-and-fluids) · [Graphics and light](#graphics-and-light) · [Movies and sci-fi](#movies-and-sci-fi) · [Games](#games) · [Clocks and instruments](#clocks-and-instruments) · [AI and voice](#ai-and-voice) · [Faces and pets](#faces-and-pets) · [Living scenes](#living-scenes) · [Holidays](#holidays) · [Robots and connected devices](#robots-and-connected-devices)
+
+## Space and science
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-PixelCity"><img width="260" alt="Pixel City · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-PixelCity/main/docs/images/demo.gif"><br><b>Pixel City</b></a></td>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-Aurora"><img width="260" alt="Aurora · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-Aurora/main/docs/images/demo.gif"><br><b>Aurora</b></a></td>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-Jellyfish"><img width="260" alt="Jellyfish · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-Jellyfish/main/docs/images/demo.gif"><br><b>Jellyfish</b></a></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-BlackHole"><img src="assets/gallery/ESP32-BlackHole.webp" alt="Black Hole"><br><b>Black Hole</b></a><br><sub>Gravity bends the light around it</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-SolarFlare"><img src="assets/gallery/ESP32-SolarFlare.webp" alt="Solar Flare"><br><b>Solar Flare</b></a><br><sub>Solar flares and plasma loops</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Galaxy"><img src="assets/gallery/ESP32-Galaxy.webp" alt="Galaxy"><br><b>Galaxy</b></a><br><sub>Rotating spiral galaxy</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-Oscilloscope"><img width="260" alt="Oscilloscope · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-Oscilloscope/main/docs/images/demo.gif"><br><b>Oscilloscope</b></a></td>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-Aquarium"><img width="260" alt="Aquarium · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-Aquarium/main/docs/images/demo.gif"><br><b>Aquarium</b></a></td>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-ZenGarden"><img width="260" alt="Zen Garden · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-ZenGarden/main/docs/images/demo.gif"><br><b>Zen Garden</b></a></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Globe"><img src="assets/gallery/ESP32-Globe.webp" alt="Globe"><br><b>Globe</b></a><br><sub>Glowing, rotating Earth</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Planetarium"><img src="assets/gallery/ESP32-Planetarium.webp" alt="Planetarium"><br><b>Planetarium</b></a><br><sub>Real stars you explore by moving it</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Aurora"><img src="assets/gallery/ESP32-Aurora.webp" alt="Aurora"><br><b>Aurora</b></a><br><sub>Northern lights over a lake</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Tornado"><img src="assets/gallery/ESP32-Tornado.webp" alt="Tornado"><br><b>Tornado</b></a><br><sub>Twister made of particles</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-LightningStorm"><img src="assets/gallery/ESP32-LightningStorm.webp" alt="Lightning Storm"><br><b>Lightning Storm</b></a><br><sub>Thunderstorm over the city</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-DNA"><img src="assets/gallery/ESP32-DNA.webp" alt="DNA"><br><b>DNA</b></a><br><sub>Rotating double helix</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Atom"><img src="assets/gallery/ESP32-Atom.webp" alt="Atom"><br><b>Atom</b></a><br><sub>Glowing nucleus and orbital trails</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-PlasmaBall"><img src="assets/gallery/ESP32-PlasmaBall.webp" alt="Plasma Ball"><br><b>Plasma Ball</b></a><br><sub>Plasma globe you can touch and tilt</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Lightning"><img src="assets/gallery/ESP32-Lightning.webp" alt="Lightning"><br><b>Lightning</b></a><br><sub>Procedural lightning bolts</sub></td>
 </tr>
 </table>
 
-[Living scenes (13)](#living-scenes) · [Agents and audio (11)](#agents-and-audio) · [Props and celebrations (16)](#props-and-celebrations) · [Games (17)](#games) · [Science and space (7)](#science-and-space) · [Graphics and light (14)](#graphics-and-light) · [Physics and motion (16)](#physics-and-motion) · [Connected devices (9)](#connected-devices) · [More projects (2)](#more-projects) · [Instruments and displays (9)](#instruments-and-displays)
+## Physics and fluids
 
-## Living scenes
-
-[Open the animated gallery](README-living-scenes.md)
-
-- **[TideLife](https://github.com/luisllamasbinaburo/Arduino-TideLife)** — An evolving pocket ocean for ESP32: soft swimming creatures with inherited genomes, nutrients and natural selection.
-- **[Aquarium](https://github.com/luisllamasbinaburo/ESP32-Aquarium)** — A pocket tropical aquarium for ESP32 with feeding, swimming fish, swaying plants, bubbles and a night mode.
-- **[Bonsai](https://github.com/luisllamasbinaburo/ESP32-Bonsai)** — Watch a bonsai grow through four seasons on ESP32 and M5Stack with a C++ desktop simulator.
-- **[FaceExpressions](https://github.com/luisllamasbinaburo/ESP32-FaceExpressions)** — Cute animated faces for robots with fluid morphing between expressions (ESP32, M5Stack, Arduino)
-- **[HammockRocker](https://github.com/luisllamasbinaburo/ESP32-HammockRocker)** — An ESP32 and a servo that rock your hammock, controlled from your phone
-- **[Jellyfish](https://github.com/luisllamasbinaburo/ESP32-Jellyfish)** — A bioluminescent jellyfish with a translucent bell and flowing tentacles on ESP32 and M5Stack.
-- **[Panda](https://github.com/luisllamasbinaburo/ESP32-Panda)** — A panda munches bamboo in a sunlit grove. Watch its paw slide along the stalk as it takes a bite, with butterflies fluttering overhead. The eight-second scene starts automatically.
-- **[Penguin](https://github.com/luisllamasbinaburo/ESP32-Penguin)** — A little penguin skates across a frozen lake, slips, lands in a puff of snow and rocks back onto its feet. It skates home to start again. The eight-second scene starts automatically.
-- **[Petuino](https://github.com/luisllamasbinaburo/ESP32-Petuino)** — A &quot;tamagochi&quot; like virtual pet for ESP32
-- **[PixelCity](https://github.com/luisllamasbinaburo/ESP32-PixelCity)** — An isometric city for ESP32 with moving traffic, rooftop beacons, parks and a day-night cycle.
-- **[SleepyCat](https://github.com/luisllamasbinaburo/ESP32-SleepyCat)** — A ginger kitten naps on a cushion by a rainy window. Its ears twitch and its tail curls over its paws while steam drifts from a mug. The preview triggers the dream effect halfway through. The eight-second scene starts automatically.
-- **[SnowGlobe](https://github.com/luisllamasbinaburo/ESP32-SnowGlobe)** — Digital snow globe for the M5Stack Core2: tilt it and the snow slides inside the glass, shake it to stir the snow
-- **[ZenGarden](https://github.com/luisllamasbinaburo/ESP32-ZenGarden)** — A quiet Japanese rock garden for ESP32 with drifting petals, raked sand, fireflies and a C++ simulator.
-
-## Agents and audio
-
-[Open the animated gallery](README-agents-and-audio.md)
-
-- **[AgentGarden](https://github.com/luisllamasbinaburo/ESP32-AgentGarden)** — Your local Codex agents as four animated characters on an M5StickC Plus or Core2: a .NET orchestrator with web dashboard, approvals and MCP server, publishing agent states over MQTT.
-- **[AgentInbox](https://github.com/luisllamasbinaburo/ESP32-AgentInbox)** — E-paper inbox for AI coding agents: an M5Paper lists your Claude Code and Codex conversations, the ones waiting for you first.
-- **[AIQuotaMonitor](https://github.com/luisllamasbinaburo/ESP32-AIQuotaMonitor)** — Desk display for your Codex rate limits: animated rings with % left, reset countdown and pace marker on an M5StickC Plus or Core2, fed over MQTT by a small .NET app.
-- **[AIWalkieTalkie](https://github.com/luisllamasbinaburo/ESP32-AIWalkieTalkie)** — Push-to-talk AI walkie-talkie for M5StickC Plus and Core2: ask OpenAI, Codex or Claude Code out loud through a .NET bridge on your PC
-- **[ApproveButton](https://github.com/luisllamasbinaburo/ESP32-ApproveButton)** — Physical approve button for coding agent permissions: M5StickC Plus / Core2 over MQTT, with a .NET bridge for Codex
-- **[BabyCryDetector](https://github.com/luisllamasbinaburo/ESP32-BabyCryDetector)** — M5StickC Plus baby cry detector: FFT + harmonic pitch detection on the ESP32, with an animated crying baby, alarm and PC simulator
-- **[MCPServer](https://github.com/luisllamasbinaburo/ESP32-MCPServer)** — MCP server running on an M5Stack (ESP32): let an AI drive its LED and screen over WiFi
-- **[OfflineWakeWord](https://github.com/luisllamasbinaburo/ESP32-OfflineWakeWord)** — Teach an M5StickC Plus your own wake word by saying it three times. MFCC + DTW, 100% offline on the ESP32.
-- **[PocketTranslator](https://github.com/luisllamasbinaburo/ESP32-PocketTranslator)** — Push-to-talk pocket translator for M5StickC Plus and Core2: speech to text, translation and voice through a small .NET bridge
-- **[PromptMacropad](https://github.com/luisllamasbinaburo/ESP32-PromptMacropad)** — Wireless prompt macropad for AI assistants: M5Stack Core2, M5Paper or M5StickC Plus send prompts over MQTT and a .NET bridge types them on your PC
-- **[SoundClassifier](https://github.com/luisllamasbinaburo/ESP32-SoundClassifier)** — Teach an M5StickC Plus to recognise sounds: a tiny neural network trained on the ESP32 itself
-
-## Props and celebrations
-
-[Open the animated gallery](README-props-and-celebrations.md)
-
-- **[ArcReactor](https://github.com/luisllamasbinaburo/ESP32-ArcReactor)** — Procedural glowing arc reactor for the M5StickC Plus: ignition sequence, power surges, six colors and tilt-driven reflections
-- **[Christmas](https://github.com/luisllamasbinaburo/ESP32-Christmas)** — A snowman waves next to a Christmas tree as the northern lights drift over a snowy cottage. Fairy lights sparkle, smoke curls out of the chimney and snow falls at three different speeds. The eight-second scene starts automatically.
-- **[DeathStar](https://github.com/luisllamasbinaburo/ESP32-DeathStar)** — A procedural Death Star for the ESP32 with motion controls, M5Stack display and a C++ desktop simulator.
-- **[DeusExMachina](https://github.com/luisllamasbinaburo/ESP32-DeusExMachina)** — A face made of 2000 particles for the M5Stack Core2: it blinks, talks, breaks up and forms again
-- **[DrStrangePortal](https://github.com/luisllamasbinaburo/ESP32-DrStrangePortal)** — Doctor Strange-style spark portal for M5StickC Plus: twist to open, real-time particles, bloom and reflective floor.
-- **[EnterpriseD](https://github.com/luisllamasbinaburo/ESP32-EnterpriseD)** — An LCARS-inspired Enterprise-D shield console for ESP32 and M5Stack with four animated sectors and a C++ desktop simulator.
-- **[FluxCapacitor](https://github.com/luisllamasbinaburo/ESP32-FluxCapacitor)** — A shake-activated flux capacitor for ESP32 and M5Stack with an animated 88 mph speedometer and C++ desktop simulator.
-- **[Halloween](https://github.com/luisllamasbinaburo/ESP32-Halloween)** — A smiling pumpkin hosts a lantern party in a moonlit garden. Little bats flap past the cottage, fireflies drift through the flowers and a friendly ghost floats up to say hello. The eight-second animation starts automatically.
-- **[LightSaber](https://github.com/luisllamasbinaburo/ESP32-LightSaber)** — A light saber for the M5StickC family: gyroscope swings and clashes, synthesized sounds and spark particles
-- **[NewYear2027](https://github.com/luisllamasbinaburo/ESP32-NewYear2027)** — A three-second countdown opens a waterfront celebration. Fireworks light up the skyline behind a Spanish “¡Feliz Año!” greeting and gold 2027 numerals. This is a repeating greeting card, independent of the calendar and clock. The eight-second animation starts automatically.
-- **[OneRing](https://github.com/luisllamasbinaburo/ESP32-OneRing)** — A procedural golden ring for ESP32 and M5Stack with glowing calligraphy, animated fire, tilt controls and a C++ simulator.
-- **[PipBoy](https://github.com/luisllamasbinaburo/ESP32-PipBoy)** — Retro wrist terminal with five interactive screens for ESP32 with a desktop simulator
-- **[Sauron](https://github.com/luisllamasbinaburo/ESP32-Sauron)** — Procedural fiery eye with lightning for the M5StickC Plus, rendered live in strips with DMA
-- **[Stargate](https://github.com/luisllamasbinaburo/ESP32-Stargate)** — Star gate for the round M5Stack Dial: short dialing sequence, particle water burst, glinting event horizon, touch ripples and knob.
-- **[Valentine](https://github.com/luisllamasbinaburo/ESP32-Valentine)** — Two kittens meet in a flower garden. They close their eyes, share a little heart and drift apart while a bigger heart beats overhead. The eight-second animation starts automatically.
-- **[WarpCore](https://github.com/luisllamasbinaburo/ESP32-WarpCore)** — An animated Enterprise-D warp core for ESP32 and M5Stack with synchronized pulses, LCARS controls and a C++ simulator.
-
-## Games
-
-[Open the animated gallery](README-games.md)
-
-- **[Asteroids](https://github.com/luisllamasbinaburo/ESP32-Asteroids)** — Pilot a vector ship through four fields of tumbling, fragmenting rocks.
-- **[BellBounce](https://github.com/luisllamasbinaburo/ESP32-BellBounce)** — A mountain festival puzzle for ESP32. Bounce a bright blue ball through three arrangements of bells and wooden towers.
-- **[BlockDrop](https://github.com/luisllamasbinaburo/ESP32-BlockDrop)** — Falling-block puzzle for the M5StickC Plus: tilt to move, buttons to rotate and drop. M5Unified, with a PC simulator.
-- **[BrickBreaker](https://github.com/luisllamasbinaburo/ESP32-BrickBreaker)** — Tilt-controlled brick breaker game for M5StickC Plus (M5Unified), with a PC simulator that generates the demo GIF
-- **[BubbleShooter](https://github.com/luisllamasbinaburo/ESP32-BubbleShooter)** — Bubble shooter game for the M5StickC Plus: tilt to aim, pop groups of three. Built with M5Unified, with a PC simulator.
-- **[FlappyBirds](https://github.com/luisllamasbinaburo/ESP32-FlappyBirds)** — Fly a turquoise hummingbird through a mountain valley with layered scenery and hanging rock formations.
-- **[LightCycles](https://github.com/luisllamasbinaburo/ESP32-LightCycles)** — Race the cyan bike through a neon city arena. A chase camera follows every quarter turn as two computer-controlled rivals cut across the grid, leaving solid walls of light.
-- **[Maze](https://github.com/luisllamasbinaburo/ESP32-Maze)** — Tilt maze for the M5StickC Plus: watch the maze being generated (backtracker / Wilson), then roll the ball to the exit
-- **[MazeChase](https://github.com/luisllamasbinaburo/ESP32-MazeChase)** — Collect crystals in an original neon maze while three clockwork drones close in. For ESP32 and Windows.
-- **[MissileDefense](https://github.com/luisllamasbinaburo/ESP32-MissileDefense)** — Keep six pixel cities lit through five meteor showers using expanding rings of light.
-- **[Pinball](https://github.com/luisllamasbinaburo/ESP32-Pinball)** — An original neon pinball game for ESP32 with two independent flippers, illuminated bumpers and three balls.
-- **[Pong](https://github.com/luisllamasbinaburo/ESP32-Pong)** — A first-to-five paddle duel on a green phosphor display with scanlines and a fading ball trace.
-- **[Pseudo3DRacer](https://github.com/luisllamasbinaburo/ESP32-Pseudo3DRacer)** — An original retro road racer for ESP32 with hills, sweeping curves, traffic and a three-lap time trial.
-- **[Snake](https://github.com/luisllamasbinaburo/ESP32-Snake)** — Guide a lime-green snake through a checkerboard garden. Pick fruit and grow without crossing your own path. For ESP32 and Windows.
-- **[SpaceInvasion](https://github.com/luisllamasbinaburo/ESP32-SpaceInvasion)** — Clear four formations of original pixel-art aliens in a scrolling star field.
-- **[SporeDuel](https://github.com/luisllamasbinaburo/ESP32-SporeDuel)** — Two mushroom colonies compete for a moonlit garden. Play against the computer or share the controls with a friend.
-- **[TicTacToe](https://github.com/luisllamasbinaburo/ESP32-TicTacToe)** — Touch tic-tac-toe for M5Stack Core2 / CoreS3 with an unbeatable minimax CPU
-
-## Science and space
-
-[Open the animated gallery](README-science-and-space.md)
-
-- **[Atom](https://github.com/luisllamasbinaburo/ESP32-Atom)** — Animated atom with a glowing nucleus and orbital trails for ESP32 with a desktop simulator
-- **[BlackHole](https://github.com/luisllamasbinaburo/ESP32-BlackHole)** — Gravitationally lensed black hole animation for ESP32 and M5StickC Plus: precomputed Schwarzschild ray tracing, integer-only frame loop.
-- **[DNA](https://github.com/luisllamasbinaburo/ESP32-DNA)** — Rotating double helix with luminous paired strands for ESP32 with a desktop simulator
-- **[Galaxy](https://github.com/luisllamasbinaburo/ESP32-Galaxy)** — A rotating spiral galaxy rendered in real time on an M5StickC Plus (ESP32)
-- **[Globe](https://github.com/luisllamasbinaburo/ESP32-Globe)** — A glowing, rotating Earth for the M5StickC Plus
-- **[Planetarium](https://github.com/luisllamasbinaburo/ESP32-Planetarium)** — Motion-controlled pocket planetarium for the M5StickC Plus: real stars, glowing constellations and a nebula sky
-- **[SolarFlare](https://github.com/luisllamasbinaburo/ESP32-SolarFlare)** — Procedural solar flares, plasma loops and an animated corona on ESP32 with an M5Stack display and C++ simulator.
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Liquids"><img src="assets/gallery/ESP32-Liquids.webp" alt="Liquids"><br><b>Liquids</b></a><br><sub>Tilt and shake a tank of liquid</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-WaterTank"><img src="assets/gallery/ESP32-WaterTank.webp" alt="Water Tank"><br><b>Water Tank</b></a><br><sub>3D water with refraction</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Mercury"><img src="assets/gallery/ESP32-Mercury.webp" alt="Mercury"><br><b>Mercury</b></a><br><sub>Liquid metal drops that merge</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-BallPit"><img src="assets/gallery/ESP32-BallPit.webp" alt="Ball Pit"><br><b>Ball Pit</b></a><br><sub>640 beads that pour and splash</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-FluidInk"><img src="assets/gallery/ESP32-FluidInk.webp" alt="Fluid Ink"><br><b>Fluid Ink</b></a><br><sub>Two streams of ink that twist</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-SmokeChamber"><img src="assets/gallery/ESP32-SmokeChamber.webp" alt="Smoke Chamber"><br><b>Smoke Chamber</b></a><br><sub>Smoke that follows the tilt</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Fluids"><img src="assets/gallery/ESP32-Fluids.webp" alt="Fluids"><br><b>Fluids</b></a><br><sub>Stable Fluids in real time</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Fire"><img src="assets/gallery/ESP32-Fire.webp" alt="Fire"><br><b>Fire</b></a><br><sub>Flames that always burn upwards</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Sand"><img src="assets/gallery/ESP32-Sand.webp" alt="Sand"><br><b>Sand</b></a><br><sub>Hourglass you can turn over</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-NewtonsCradle"><img src="assets/gallery/ESP32-NewtonsCradle.webp" alt="Newton&#x27;s Cradle"><br><b>Newton's Cradle</b></a><br><sub>Five balls with audible collisions</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-SoapBubble"><img src="assets/gallery/ESP32-SoapBubble.webp" alt="Soap Bubble"><br><b>Soap Bubble</b></a><br><sub>Iridescent bubble that bursts</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Slime"><img src="assets/gallery/ESP32-Slime.webp" alt="Slime"><br><b>Slime</b></a><br><sub>Squishy soft-body slime</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Clothes"><img src="assets/gallery/ESP32-Clothes.webp" alt="Clothes"><br><b>Clothes</b></a><br><sub>Verlet cloth simulation</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-VerletRope"><img src="assets/gallery/ESP32-VerletRope.webp" alt="Verlet Rope"><br><b>Verlet Rope</b></a><br><sub>Rope, chain or bungee to swing</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Particles"><img src="assets/gallery/ESP32-Particles.webp" alt="Particles"><br><b>Particles</b></a><br><sub>Emitters, attractors and obstacles</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-InvertedPendulum"><img src="assets/gallery/ESP32-InvertedPendulum.webp" alt="Inverted Pendulum"><br><b>Inverted Pendulum</b></a><br><sub>Pendulum balanced by a PID</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-BalancingBall"><img src="assets/gallery/ESP32-BalancingBall.webp" alt="Balancing Ball"><br><b>Balancing Ball</b></a><br><sub>Ball and beam with adaptive PID</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-PIDHeater"><img src="assets/gallery/ESP32-PIDHeater.webp" alt="PID Heater"><br><b>PID Heater</b></a><br><sub>PID temperature control, live chart</sub></td>
+</tr>
+</table>
 
 ## Graphics and light
 
-[Open the animated gallery](README-graphics-and-light.md)
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Render3D"><img src="assets/gallery/ESP32-Render3D.webp" alt="Render 3D"><br><b>Render 3D</b></a><br><sub>3D renderer with lights and shadows</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-PhotonCube"><img src="assets/gallery/ESP32-PhotonCube.webp" alt="Photon Cube"><br><b>Photon Cube</b></a><br><sub>Points of light that build a cube</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Kaleidoscope"><img src="assets/gallery/ESP32-Kaleidoscope.webp" alt="Kaleidoscope"><br><b>Kaleidoscope</b></a><br><sub>Mirrored patterns, tilt to change</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Raycaster"><img src="assets/gallery/ESP32-Raycaster.webp" alt="Raycaster"><br><b>Raycaster</b></a><br><sub>Textured maze to walk through</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Mandelbrot"><img src="assets/gallery/ESP32-Mandelbrot.webp" alt="Mandelbrot"><br><b>Mandelbrot</b></a><br><sub>Zoom tour through the fractal</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Wireframe"><img src="assets/gallery/ESP32-Wireframe.webp" alt="Wireframe"><br><b>Wireframe</b></a><br><sub>Spinning 3D wireframe models</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-LavaLamp"><img src="assets/gallery/ESP32-LavaLamp.webp" alt="Lava Lamp"><br><b>Lava Lamp</b></a><br><sub>Lava lamp made of metaballs</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-CPU"><img src="assets/gallery/ESP32-CPU.webp" alt="CPU"><br><b>CPU</b></a><br><sub>Light pulses on a tiny PCB</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/DEMO-ESP32-TFT-Sprite-to-WS2812B-matrix"><img src="assets/gallery/DEMO-ESP32-TFT-Sprite-to-WS2812B-matrix.webp" alt="Sprite to LED matrix"><br><b>Sprite to LED matrix</b></a><br><sub>From a TFT sprite to an LED matrix</sub></td>
+</tr>
+</table>
 
-- **[Aurora](https://github.com/luisllamasbinaburo/ESP32-Aurora)** — Northern lights over a mountain lake, rendered in real time on ESP32 and M5Stack.
-- **[Fire](https://github.com/luisllamasbinaburo/ESP32-Fire)** — Gravity-aware fire effect for the M5StickC Plus (ESP32): tilt it and the flames keep burning upwards
-- **[Kaleidoscope](https://github.com/luisllamasbinaburo/ESP32-Kaleidoscope)** — A pocket kaleidoscope for ESP32 with mirrored patterns and tilt control.
-- **[LavaLamp](https://github.com/luisllamasbinaburo/ESP32-LavaLamp)** — A tilt-controlled lava lamp for ESP32 and M5Stack with real-time metaballs, three palettes and a C++ simulator.
-- **[Lightning](https://github.com/luisllamasbinaburo/ESP32-Lightning)** — Procedural lightning bolts with glow and flicker on M5StickC Plus (ESP32, M5Unified)
-- **[LightningStorm](https://github.com/luisllamasbinaburo/ESP32-LightningStorm)** — A procedural thunderstorm over a waterfront city for ESP32 and M5Stack.
-- **[Mandelbrot](https://github.com/luisllamasbinaburo/ESP32-Mandelbrot)** — Dual-core Mandelbrot zoom tour for M5StickC Plus (M5Unified), with a desktop simulator
-- **[ParticleFaces](https://github.com/luisllamasbinaburo/ESP32-ParticleFaces)** — Animated robot eyes made of twinkling particles for ESP32 displays. Particle version of ESP32_Faces.
-- **[PhotonCube](https://github.com/luisllamasbinaburo/ESP32-PhotonCube)** — Light pulses follow PCB traces into a central emitter. Hundreds of glowing points rise from the board, assemble into a rotating 3D cube and scatter upwards. The eight-second sequence repeats automatically.
-- **[PlasmaBall](https://github.com/luisllamasbinaburo/ESP32-PlasmaBall)** — A plasma globe for the M5StickC Plus: crackling filaments you can touch, tilt and shake. Procedural, ~30 fps, with a PC simulator.
-- **[Portal](https://github.com/luisllamasbinaburo/ESP32-Portal)** — Luminous blue and orange portal effects for M5StickC Plus, with an optional two-device ESP-NOW tilt game.
-- **[Raycaster](https://github.com/luisllamasbinaburo/ESP32-Raycaster)** — Textured raycasting engine and explorable maze for ESP32 and M5Stack displays.
-- **[Render3D](https://github.com/luisllamasbinaburo/ESP32-Render3D)** — Software 3D renderer for ESP32 with Phong shading, dynamic lights, soft floor shadows and a desktop simulator.
-- **[Wireframe](https://github.com/luisllamasbinaburo/ESP32-Wireframe)** — Spinning 3D wireframe models on the M5StickC Plus, with perspective, depth shading and tilt control
+## Movies and sci-fi
 
-## Physics and motion
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-OneRing"><img src="assets/gallery/ESP32-OneRing.webp" alt="One Ring"><br><b>One Ring</b></a><br><sub>Golden ring over the fire</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Sauron"><img src="assets/gallery/ESP32-Sauron.webp" alt="Sauron"><br><b>Sauron</b></a><br><sub>Fiery eye with lightning</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-DeathStar"><img src="assets/gallery/ESP32-DeathStar.webp" alt="Death Star"><br><b>Death Star</b></a><br><sub>Death Star with motion controls</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-EnterpriseD"><img src="assets/gallery/ESP32-EnterpriseD.webp" alt="Enterprise-D"><br><b>Enterprise-D</b></a><br><sub>Enterprise-D shield console</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-WarpCore"><img src="assets/gallery/ESP32-WarpCore.webp" alt="Warp Core"><br><b>Warp Core</b></a><br><sub>Pulsing warp core</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-FluxCapacitor"><img src="assets/gallery/ESP32-FluxCapacitor.webp" alt="Flux Capacitor"><br><b>Flux Capacitor</b></a><br><sub>Shake it to reach 88 mph</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Stargate"><img src="assets/gallery/ESP32-Stargate.webp" alt="Stargate"><br><b>Stargate</b></a><br><sub>Star gate for the round M5Stack Dial</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-DrStrangePortal"><img src="assets/gallery/ESP32-DrStrangePortal.webp" alt="Dr Strange Portal"><br><b>Dr Strange Portal</b></a><br><sub>Twist it to open a portal of sparks</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-ArcReactor"><img src="assets/gallery/ESP32-ArcReactor.webp" alt="Arc Reactor"><br><b>Arc Reactor</b></a><br><sub>Arc reactor with ignition sequence</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-PipBoy"><img src="assets/gallery/ESP32-PipBoy.webp" alt="Pip-Boy"><br><b>Pip-Boy</b></a><br><sub>Wrist terminal with five screens</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-LightSaber"><img src="assets/gallery/ESP32-LightSaber.webp" alt="Light Saber"><br><b>Light Saber</b></a><br><sub>Swings, clashes and sound</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Portal"><img src="assets/gallery/ESP32-Portal.webp" alt="Portal"><br><b>Portal</b></a><br><sub>Blue and orange linked portals</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-DeusExMachina"><img src="assets/gallery/ESP32-DeusExMachina.webp" alt="Deus Ex Machina"><br><b>Deus Ex Machina</b></a><br><sub>A face made of 2000 particles</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Monday"><img src="assets/gallery/ESP32-Monday.webp" alt="Monday"><br><b>Monday</b></a><br><sub>Sci-fi assistant HUD</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/M5Paper-Starfield"><img src="assets/gallery/M5Paper-Starfield.webp" alt="M5Paper Starfield"><br><b>M5Paper Starfield</b></a><br><sub>E-ink power console for Starfield</sub></td>
+</tr>
+</table>
 
-[Open the animated gallery](README-physics-and-motion.md)
+## Games
 
-- **[BalancingBall](https://github.com/luisllamasbinaburo/ESP32-BalancingBall)** — Ball and beam balanced by an adaptive PID on an M5StickC Plus, with a PC simulator
-- **[BallPit](https://github.com/luisllamasbinaburo/ESP32-BallPit)** — A ball pit of 3D liquid beads behind the screen of an M5StickC Plus: 640 particles that pour, splash and spread as you tilt it
-- **[FluidInk](https://github.com/luisllamasbinaburo/ESP32-FluidInk)** — Two streams of coloured ink twist into ribbons in a tilt-controlled ESP32 simulation.
-- **[Fluids](https://github.com/luisllamasbinaburo/ESP32-Fluids)** — Real-time fluid simulation (Stable Fluids) on an M5StickC Plus: pour ink and tilt the device to stir it
-- **[InvertedPendulum](https://github.com/luisllamasbinaburo/ESP32-InvertedPendulum)** — Inverted pendulum on a cart balanced by a PID on an M5StickC Plus, with a PC simulator
-- **[Liquids](https://github.com/luisllamasbinaburo/ESP32-Liquids)** — Tilt, shake and splash a tank of liquid on an M5StickC Plus: real-time FLIP fluid with beer foam, fizzy cola and cracking lava
-- **[Mercury](https://github.com/luisllamasbinaburo/ESP32-Mercury)** — A tilt-controlled liquid metal simulation with merging reflective drops for ESP32.
-- **[NewtonsCradle](https://github.com/luisllamasbinaburo/ESP32-NewtonsCradle)** — An interactive five-ball Newton cradle for ESP32 with pendulum motion and audible collisions.
-- **[Particles](https://github.com/luisllamasbinaburo/ESP32-Particles)** — Tilt-controlled particle system for the M5StickC Plus: emitters, attractors and obstacles with gravity from the IMU
-- **[Sand](https://github.com/luisllamasbinaburo/ESP32-Sand)** — Falling sand hourglass for the M5StickC Plus. Tilt it, or link two devices top to top and pour the sand from one into the other over ESP-NOW.
-- **[Slime](https://github.com/luisllamasbinaburo/ESP32-Slime)** — Squishy 2D soft-body slime for ESP32 / M5StickC Plus: Arduino library, animated demo and PC simulator
-- **[SmokeChamber](https://github.com/luisllamasbinaburo/ESP32-SmokeChamber)** — A pocket smoke chamber for ESP32 with swirling plumes that respond to tilt.
-- **[SoapBubble](https://github.com/luisllamasbinaburo/ESP32-SoapBubble)** — An iridescent soap bubble for ESP32 that drifts, bursts into droplets and grows back.
-- **[Tornado](https://github.com/luisllamasbinaburo/ESP32-Tornado)** — A swirling particle tornado with a moving funnel and a ground-level dust cloud on ESP32 and M5Stack.
-- **[VerletRope](https://github.com/luisllamasbinaburo/ESP32-VerletRope)** — A rope simulated with Verlet integration on the M5StickC: tilt to swing it, cut it, switch to a chain or a bungee
-- **[WaterTank](https://github.com/luisllamasbinaburo/ESP32-WaterTank)** — A tank of 3D particle water behind the screen of an M5StickC Plus: screen-space water rendering with refraction, absorption and reflections, physics and rendering on both ESP32 cores
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Pseudo3DRacer"><img src="assets/gallery/ESP32-Pseudo3DRacer.webp" alt="Pseudo 3D Racer"><br><b>Pseudo 3D Racer</b></a><br><sub>Retro road racer with traffic</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-LightCycles"><img src="assets/gallery/ESP32-LightCycles.webp" alt="Light Cycles"><br><b>Light Cycles</b></a><br><sub>Neon bike race against two rivals</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Pinball"><img src="assets/gallery/ESP32-Pinball.webp" alt="Pinball"><br><b>Pinball</b></a><br><sub>Two flippers and three balls</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-SpaceInvasion"><img src="assets/gallery/ESP32-SpaceInvasion.webp" alt="Space Invasion"><br><b>Space Invasion</b></a><br><sub>Four formations of pixel aliens</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-FlappyBirds"><img src="assets/gallery/ESP32-FlappyBirds.webp" alt="Flappy Birds"><br><b>Flappy Birds</b></a><br><sub>A hummingbird in the mountains</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Asteroids"><img src="assets/gallery/ESP32-Asteroids.webp" alt="Asteroids"><br><b>Asteroids</b></a><br><sub>Vector ship among the rocks</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-MazeChase"><img src="assets/gallery/ESP32-MazeChase.webp" alt="Maze Chase"><br><b>Maze Chase</b></a><br><sub>Collect crystals, avoid the drones</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-MissileDefense"><img src="assets/gallery/ESP32-MissileDefense.webp" alt="Missile Defense"><br><b>Missile Defense</b></a><br><sub>Keep six cities lit</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-SporeDuel"><img src="assets/gallery/ESP32-SporeDuel.webp" alt="Spore Duel"><br><b>Spore Duel</b></a><br><sub>Mushroom artillery for one or two</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-BellBounce"><img src="assets/gallery/ESP32-BellBounce.webp" alt="Bell Bounce"><br><b>Bell Bounce</b></a><br><sub>Ring the bells with a bouncing ball</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-BubbleShooter"><img src="assets/gallery/ESP32-BubbleShooter.webp" alt="Bubble Shooter"><br><b>Bubble Shooter</b></a><br><sub>Tilt to aim, pop groups of three</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-BlockDrop"><img src="assets/gallery/ESP32-BlockDrop.webp" alt="Block Drop"><br><b>Block Drop</b></a><br><sub>Falling blocks, moved by tilt</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-BrickBreaker"><img src="assets/gallery/ESP32-BrickBreaker.webp" alt="Brick Breaker"><br><b>Brick Breaker</b></a><br><sub>Tilt-controlled brick breaker</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Snake"><img src="assets/gallery/ESP32-Snake.webp" alt="Snake"><br><b>Snake</b></a><br><sub>Snake in a checkerboard garden</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Pong"><img src="assets/gallery/ESP32-Pong.webp" alt="Pong"><br><b>Pong</b></a><br><sub>First to five on green phosphor</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Maze"><img src="assets/gallery/ESP32-Maze.webp" alt="Maze"><br><b>Maze</b></a><br><sub>Tilt to roll the ball to the exit</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-TicTacToe"><img src="assets/gallery/ESP32-TicTacToe.webp" alt="Tic Tac Toe"><br><b>Tic Tac Toe</b></a><br><sub>Against an unbeatable CPU</sub></td>
+</tr>
+</table>
 
-## Connected devices
+## Clocks and instruments
 
-[Open the animated gallery](README-connected-devices.md)
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Nixie"><img src="assets/gallery/ESP32-Nixie.webp" alt="Nixie"><br><b>Nixie</b></a><br><sub>Six-digit Nixie tube clock</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-FlipClock"><img src="assets/gallery/ESP32-FlipClock.webp" alt="Flip Clock"><br><b>Flip Clock</b></a><br><sub>Split-flap mechanical clock</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Steampunk"><img src="assets/gallery/ESP32-Steampunk.webp" alt="Steampunk"><br><b>Steampunk</b></a><br><sub>Meshing gears and a piston</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Oscilloscope"><img src="assets/gallery/ESP32-Oscilloscope.webp" alt="Oscilloscope"><br><b>Oscilloscope</b></a><br><sub>Retro CRT oscilloscope</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Sonar"><img src="assets/gallery/ESP32-Sonar.webp" alt="Sonar"><br><b>Sonar</b></a><br><sub>Sweeping beam and fading echoes</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-SpectrumAnalyzer"><img src="assets/gallery/ESP32-SpectrumAnalyzer.webp" alt="Spectrum Analyzer"><br><b>Spectrum Analyzer</b></a><br><sub>Bars, waterfall and scope from the mic</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-RetroAmp"><img src="assets/gallery/ESP32-RetroAmp.webp" alt="RetroAmp"><br><b>RetroAmp</b></a><br><sub>90s-style MP3 player</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/DEMO-ESP32-PC-Resource-Monitor"><img src="assets/gallery/DEMO-ESP32-PC-Resource-Monitor.webp" alt="PC Monitor"><br><b>PC Monitor</b></a><br><sub>CPU, GPU and RAM of your PC</sub></td>
+</tr>
+</table>
 
-- **[Camera-Webserver](https://github.com/luisllamasbinaburo/ESP32-Camera-Webserver)** — Serve an ESP32 camera feed over HTTP.
-- **[Examples](https://github.com/luisllamasbinaburo/ESP32-Examples)** — Ejemplos de los tutoriales sobre el ESP32
-- **[FridgeWatch](https://github.com/luisllamasbinaburo/ESP32-FridgeWatch)** — Who opened the fridge? An M5StickC Plus on the door measures its angle with the gyroscope, counts the raids and tells a second M5Stack over ESP-NOW
-- **[LearnColors](https://github.com/luisllamasbinaburo/ESP32-LearnColors)** — Colour-learning toy for small children on the M5Stack Core2: tap the screen and it says the colour
-- **[PIDHeater](https://github.com/luisllamasbinaburo/ESP32-PIDHeater)** — PID temperature control demo on an M5StickC Plus: simulated heater, lagged heater and cooler with a live chart
-- **[RemoteCanvas](https://github.com/luisllamasbinaburo/ESP32-RemoteCanvas)** — Draw on an M5StickC Plus over WiFi: from your phone or any program via WebSocket (JSON + RGB565)
-- **[RobotArm](https://github.com/luisllamasbinaburo/ESP32-RobotArm)** — A tiny robot arm with inverse kinematics inside an M5StickC: stacks boxes and keeps your coffee steady
-- **[Twitch-Pixel](https://github.com/luisllamasbinaburo/ESP32-Twitch-Pixel)** — Connect a pixel display to Twitch.
-- **[VideoStreaming](https://github.com/luisllamasbinaburo/ESP32-VideoStreaming)** — Stream your PC screen, a webcam or a video over WiFi to the display of an M5StickC Plus (ESP32, M5Unified, .NET sender)
+## AI and voice
 
-## More projects
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-DotMonitor"><img src="assets/gallery/ESP32-DotMonitor.webp" alt="Dot Monitor"><br><b>Dot Monitor</b></a><br><sub>See what each AI agent is doing</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-AgentGarden"><img src="assets/gallery/ESP32-AgentGarden.webp" alt="Agent Garden"><br><b>Agent Garden</b></a><br><sub>Your Codex agents as characters</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-AIQuotaMonitor"><img src="assets/gallery/ESP32-AIQuotaMonitor.webp" alt="AI Quota Monitor"><br><b>AI Quota Monitor</b></a><br><sub>Rings with your Codex rate limits</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-ApproveButton"><img src="assets/gallery/ESP32-ApproveButton.webp" alt="Approve Button"><br><b>Approve Button</b></a><br><sub>Physical approve button for agents</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-AIWalkieTalkie"><img src="assets/gallery/ESP32-AIWalkieTalkie.webp" alt="AI Walkie Talkie"><br><b>AI Walkie Talkie</b></a><br><sub>Talk to an AI, push-to-talk</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-MCPServer"><img src="assets/gallery/ESP32-MCPServer.webp" alt="MCP Server"><br><b>MCP Server</b></a><br><sub>Let an AI draw on the screen</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-PocketTranslator"><img src="assets/gallery/ESP32-PocketTranslator.webp" alt="Pocket Translator"><br><b>Pocket Translator</b></a><br><sub>Speak and hear the translation</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-OfflineWakeWord"><img src="assets/gallery/ESP32-OfflineWakeWord.webp" alt="Offline Wake Word"><br><b>Offline Wake Word</b></a><br><sub>Your own wake word, offline</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-SoundClassifier"><img src="assets/gallery/ESP32-SoundClassifier.webp" alt="Sound Classifier"><br><b>Sound Classifier</b></a><br><sub>Neural network trained on the ESP32</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-PromptMacropad"><img src="assets/gallery/ESP32-PromptMacropad.webp" alt="Prompt Macropad"><br><b>Prompt Macropad</b></a><br><sub>Send prompts from a macropad</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-AgentInbox"><img src="assets/gallery/ESP32-AgentInbox.webp" alt="Agent Inbox"><br><b>Agent Inbox</b></a><br><sub>E-paper inbox for coding agents</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-BabyCryDetector"><img src="assets/gallery/ESP32-BabyCryDetector.webp" alt="Baby Cry Detector"><br><b>Baby Cry Detector</b></a><br><sub>Hears a baby crying and warns you</sub></td>
+</tr>
+</table>
 
-[Open the animated gallery](README-more-projects.md)
+## Faces and pets
 
-- **[Clothes](https://github.com/luisllamasbinaburo/ESP32-Clothes)** — Verlet cloth simulation for the M5StickC Plus: tilt to move a 3D fabric mesh, with three pin modes and a PC simulator.
-- **[Monday](https://github.com/luisllamasbinaburo/ESP32-Monday)** — Animated sci-fi assistant HUD for the M5Stack Core2: a glowing core and eight rotating rings, made of two images and a few lines of code
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32_Faces"><img src="assets/gallery/ESP32_Faces.webp" alt="Faces"><br><b>Faces</b></a><br><sub>Animated eyes for robots</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-FaceExpressions"><img src="assets/gallery/ESP32-FaceExpressions.webp" alt="Face Expressions"><br><b>Face Expressions</b></a><br><sub>Faces that morph between emotions</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-ParticleFaces"><img src="assets/gallery/ESP32-ParticleFaces.webp" alt="Particle Faces"><br><b>Particle Faces</b></a><br><sub>Robot eyes made of particles</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Petuino"><img src="assets/gallery/ESP32-Petuino.webp" alt="Petuino"><br><b>Petuino</b></a><br><sub>Virtual pet to look after</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-SleepyCat"><img src="assets/gallery/ESP32-SleepyCat.webp" alt="Sleepy Cat"><br><b>Sleepy Cat</b></a><br><sub>A kitten naps by the window</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Panda"><img src="assets/gallery/ESP32-Panda.webp" alt="Panda"><br><b>Panda</b></a><br><sub>A panda munching bamboo</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Penguin"><img src="assets/gallery/ESP32-Penguin.webp" alt="Penguin"><br><b>Penguin</b></a><br><sub>A penguin skating on the ice</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/M5Paper-Islet"><img src="assets/gallery/M5Paper-Islet.webp" alt="M5Paper Islet"><br><b>M5Paper Islet</b></a><br><sub>Storybook pet on an e-ink island</sub></td>
+</tr>
+</table>
 
-## Instruments and displays
+## Living scenes
 
-[Open the animated gallery](README-instruments-and-displays.md)
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-PixelCity"><img src="assets/gallery/ESP32-PixelCity.webp" alt="Pixel City"><br><b>Pixel City</b></a><br><sub>Isometric city, day and night</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-ZenGarden"><img src="assets/gallery/ESP32-ZenGarden.webp" alt="Zen Garden"><br><b>Zen Garden</b></a><br><sub>Raked sand and drifting petals</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Bonsai"><img src="assets/gallery/ESP32-Bonsai.webp" alt="Bonsai"><br><b>Bonsai</b></a><br><sub>Grows through four seasons</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Aquarium"><img src="assets/gallery/ESP32-Aquarium.webp" alt="Aquarium"><br><b>Aquarium</b></a><br><sub>Tropical fish you can feed</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Jellyfish"><img src="assets/gallery/ESP32-Jellyfish.webp" alt="Jellyfish"><br><b>Jellyfish</b></a><br><sub>Bioluminescent jellyfish</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/Arduino-TideLife"><img src="assets/gallery/Arduino-TideLife.webp" alt="TideLife"><br><b>TideLife</b></a><br><sub>Creatures that evolve in an ocean</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/M5Paper-Atlas"><img src="assets/gallery/M5Paper-Atlas.webp" alt="M5Paper Atlas"><br><b>M5Paper Atlas</b></a><br><sub>Maps of invented worlds on e-ink</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/M5Paper-Herbario"><img src="assets/gallery/M5Paper-Herbario.webp" alt="M5Paper Herbario"><br><b>M5Paper Herbario</b></a><br><sub>A new botanical plate every day</sub></td>
+</tr>
+</table>
 
-- **[CPU](https://github.com/luisllamasbinaburo/ESP32-CPU)** — Animated processor with synchronized light pulses across a miniature PCB for ESP32 with a desktop simulator
-- **[DotMonitor](https://github.com/luisllamasbinaburo/ESP32-DotMonitor)** — A desk display for your AI agents: an animated cloud on M5StickC Plus / Core2 that shows what each agent is doing
-- **[FlipClock](https://github.com/luisllamasbinaburo/ESP32-FlipClock)** — Mechanical split-flap clock with animated digits for ESP32 with a desktop simulator
-- **[Nixie](https://github.com/luisllamasbinaburo/ESP32-Nixie)** — Six-digit Nixie tube clock with glowing cathodes for ESP32 with a desktop simulator
-- **[Oscilloscope](https://github.com/luisllamasbinaburo/ESP32-Oscilloscope)** — Retro CRT oscilloscope with simulated waveforms for ESP32 with a desktop simulator
-- **[RetroAmp](https://github.com/luisllamasbinaburo/ESP32-RetroAmp)** — 90s-style MP3 player for the M5Stack Core2: microSD playlist, real-time FFT spectrum analyzer and a retro touch skin
-- **[Sonar](https://github.com/luisllamasbinaburo/ESP32-Sonar)** — Simulated sonar with a sweeping beam and fading echoes for ESP32 with a desktop simulator
-- **[SpectrumAnalyzer](https://github.com/luisllamasbinaburo/ESP32-SpectrumAnalyzer)** — Pocket audio spectrum analyzer for the M5StickC Plus: bars, waterfall, scope and ring, drawn from the built-in mic
-- **[Steampunk](https://github.com/luisllamasbinaburo/ESP32-Steampunk)** — Clockwork animation with meshing gears and a moving piston for ESP32 with a desktop simulator
+## Holidays
 
----
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Christmas"><img src="assets/gallery/ESP32-Christmas.webp" alt="Christmas"><br><b>Christmas</b></a><br><sub>Snowman, tree and northern lights</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-NewYear2027"><img src="assets/gallery/ESP32-NewYear2027.webp" alt="New Year 2027"><br><b>New Year 2027</b></a><br><sub>Countdown and fireworks</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-SnowGlobe"><img src="assets/gallery/ESP32-SnowGlobe.webp" alt="Snow Globe"><br><b>Snow Globe</b></a><br><sub>Shake it to stir the snow</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Halloween"><img src="assets/gallery/ESP32-Halloween.webp" alt="Halloween"><br><b>Halloween</b></a><br><sub>Pumpkin, bats and a friendly ghost</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Valentine"><img src="assets/gallery/ESP32-Valentine.webp" alt="Valentine"><br><b>Valentine</b></a><br><sub>Two kittens share a heart</sub></td>
+</tr>
+</table>
 
-[Arduino libraries](https://github.com/luisllamasbinaburo/arduino-libraries) · [Maker projects](https://github.com/luisllamasbinaburo/maker-projects) · [Developer tools](https://github.com/luisllamasbinaburo/developer-tools)
+## Robots and connected devices
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-RobotArm"><img src="assets/gallery/ESP32-RobotArm.webp" alt="Robot Arm"><br><b>Robot Arm</b></a><br><sub>Tiny arm with inverse kinematics</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-VideoStreaming"><img src="assets/gallery/ESP32-VideoStreaming.webp" alt="Video Streaming"><br><b>Video Streaming</b></a><br><sub>Your PC screen or webcam over WiFi</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-RemoteCanvas"><img src="assets/gallery/ESP32-RemoteCanvas.webp" alt="Remote Canvas"><br><b>Remote Canvas</b></a><br><sub>Draw on it from your phone</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-FridgeWatch"><img src="assets/gallery/ESP32-FridgeWatch.webp" alt="Fridge Watch"><br><b>Fridge Watch</b></a><br><sub>Who opened the fridge?</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-HammockRocker"><img src="assets/gallery/ESP32-HammockRocker.webp" alt="Hammock Rocker"><br><b>Hammock Rocker</b></a><br><sub>A servo that rocks your hammock</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-LearnColors"><img src="assets/gallery/ESP32-LearnColors.webp" alt="Learn Colors"><br><b>Learn Colors</b></a><br><sub>Tap the screen, hear the colour</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/Pocket-Dongle-S3-096-Demo"><img src="assets/gallery/Pocket-Dongle-S3-096-Demo.webp" alt="Dongle S3"><br><b>Dongle S3</b></a><br><sub>Starter demo for the 0.96" dongle</sub></td>
+</tr>
+</table>
+
+## Examples and tutorials
+
+- [ESP32-Examples](https://github.com/luisllamasbinaburo/ESP32-Examples): sketches for the ESP32 tutorials
+- [ESP8266-Examples](https://github.com/luisllamasbinaburo/ESP8266-Examples): sketches for the ESP8266 tutorials
+- [ESP32-Camera-Webserver](https://github.com/luisllamasbinaburo/ESP32-Camera-Webserver): camera feed over HTTP
+- [ESP32-Twitch-Pixel](https://github.com/luisllamasbinaburo/ESP32-Twitch-Pixel): pixel display connected to Twitch
+- [Demo-ESP32-NET6-Connections](https://github.com/luisllamasbinaburo/Demo-ESP32-NET6-Connections): ways to connect an ESP32 to a .NET app
+- [Demo-M5Stack-Core2-LVGL](https://github.com/luisllamasbinaburo/Demo-M5Stack-Core2-LVGL): LVGL on the M5Stack Core2
+- [Demo-ESP32-TFT-2.8-LVGL](https://github.com/luisllamasbinaburo/Demo-ESP32-TFT-2.8-LVGL): LVGL on a 2.8" TFT
+
+I write about the ESP32, Arduino and programming at [luisllamas.es](https://www.luisllamas.es/en/), with a free [ESP32 course](https://www.luisllamas.es/en/esp8266-esp32-course/).
