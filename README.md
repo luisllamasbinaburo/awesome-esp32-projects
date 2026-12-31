@@ -1,10 +1,29 @@
 <img src="assets/header.webp" width="100%" alt="Awesome ESP32 projects, by Luis Llamas">
 
-**119 projects for the ESP32**, most of them for the M5StickC Plus and other M5Stack devices. Games, simulations, film props, clocks, robots and AI gadgets, all with their source code. Click on any of them to open its repository.
+**127 projects for the ESP32**, most of them for the M5StickC Plus and other M5Stack devices. Games, simulations, film props, clocks, robots and AI gadgets, all with their source code. Click on any of them to open its repository.
 
 The pictures come from the desktop simulators and previews of each project.
 
-[Space and science](#space-and-science) · [Physics and fluids](#physics-and-fluids) · [Graphics and light](#graphics-and-light) · [Movies and sci-fi](#movies-and-sci-fi) · [Games](#games) · [Clocks and instruments](#clocks-and-instruments) · [AI and voice](#ai-and-voice) · [Faces and pets](#faces-and-pets) · [Living scenes](#living-scenes) · [Holidays](#holidays) · [Robots and connected devices](#robots-and-connected-devices)
+[Just added](#just-added) · [Space and science](#space-and-science) · [Physics and fluids](#physics-and-fluids) · [Graphics and light](#graphics-and-light) · [Movies and sci-fi](#movies-and-sci-fi) · [Games](#games) · [Clocks and instruments](#clocks-and-instruments) · [AI and voice](#ai-and-voice) · [Faces and pets](#faces-and-pets) · [Living scenes](#living-scenes) · [Holidays](#holidays) · [Robots and connected devices](#robots-and-connected-devices)
+
+## Just added
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-DamBreak"><img src="assets/gallery/ESP32-DamBreak.webp" alt="Dam Break"><br><b>Dam Break</b></a><br><sub>A shallow-water dam breach simulation with a 3D renderer...</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-AntiGravity"><img src="assets/gallery/ESP32-AntiGravity.webp" alt="Anti Gravity"><br><b>Anti Gravity</b></a><br><sub>A tilt-controlled 3D racing demo on a neon circuit for...</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-SandBox"><img src="assets/gallery/ESP32-SandBox.webp" alt="Sand Box"><br><b>Sand Box</b></a><br><sub>Falling sand and reactive materials in a cellular...</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-PathTracer"><img src="assets/gallery/ESP32-PathTracer.webp" alt="Path Tracer"><br><b>Path Tracer</b></a><br><sub>Progressive Monte Carlo path tracing on the M5StickC Plus</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-CrashTest"><img src="assets/gallery/ESP32-CrashTest.webp" alt="Crash Test"><br><b>Crash Test</b></a><br><sub>Real-time deformable car simulation with breakable beams...</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-VoxelFlight"><img src="assets/gallery/ESP32-VoxelFlight.webp" alt="Voxel Flight"><br><b>Voxel Flight</b></a><br><sub>Fly through procedural voxel terrain with tilt controls...</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-WindTunnel"><img src="assets/gallery/ESP32-WindTunnel.webp" alt="Wind Tunnel"><br><b>Wind Tunnel</b></a><br><sub>Interactive D2Q9 lattice Boltzmann wind tunnel for the...</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/luisllamasbinaburo/ESP32-Fireplace"><img src="assets/gallery/ESP32-Fireplace.webp" alt="Fireplace"><br><b>Fireplace</b></a><br><sub>An interactive fireplace for M5StickC Plus with...</sub></td>
+</tr>
+</table>
 
 ## Space and science
 
